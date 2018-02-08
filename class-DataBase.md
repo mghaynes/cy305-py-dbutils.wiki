@@ -10,7 +10,11 @@ solnDB = DataBase(dbPath)
 _Note: There is an optional debug parameter that can be set during instantiation. Debug controls output and is only intended to be used during development._
 
 ## Class Variables
-<a href="#TableNames">TableNames</a> | <a href="#QueryNames">QueryNames</a> | <a href="#Tables">Tables</a> | <a href="#Queries">Queries</a> | <a href="#Relationships">Relationships</a>
+* TableNames
+* QueryNames
+* Tables
+* Queries
+* Relationships
 
 **_TableNames_** - A list of all table names in the database.
 ```
@@ -28,7 +32,6 @@ The TableNames variable is a list of all the table names (i.e. keys) in the Tabl
 
 **_Queries_** - Dictionary of queries. Each value in the dictionary is of class Table. See [class Table documentation](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table) for documentation on Table variables and methods. The QueryNames variable is a list of all the query names (i.e. keys) in the Queries dictionary.
 
-<p id="Relationships"></p>
 **_Relationships_** - A dictionary of dictionaries of Relationship tuples. A Relationship tuple includes the tables and fields in the relationship as well as the type of join and referential integrity.
 ```
 In : solnDB.Relationships['tableName']['foreignTableName']['fieldName']
