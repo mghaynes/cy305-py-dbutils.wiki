@@ -14,13 +14,13 @@ Tables are instantiated when the database is created.
 * ForeignKeys (Table Only)
 * SQL (Query Only)
 
-**_Name_** - The name of the table as a text string.
+**_Name_** - The name of the table as type string.
 
-**_TableType_** - The type of the table as a text string. Either 'TABLE' or 'QUERY'
+**_TableType_** - The type of the table as type string. Either 'TABLE' or 'QUERY'
 
-**_RecordCount_** - The number of records in the table/query as an integer.
+**_RecordCount_** - The number of records in the table/query as type integer.
 
-**_ColumnCount_** - The number of columns in the table/query as an integer.
+**_ColumnCount_** - The number of columns in the table/query as type integer.
 
 **_ColumnMetaData_**
 
