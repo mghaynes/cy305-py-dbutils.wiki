@@ -22,22 +22,17 @@ Out: ['tableName1', 'tableName2','tableName3']
 In : solnDB.Relationships['tableName']['foreignTableName']['fieldName']
 Out: Relationship(Table='tableName', Field='fieldName', RelatedTable='foreignTableName', RelatedField='foreignFieldName', EnforceIntegrity=[True|False], JoinType=['INNER'|'RIGHT'|'LEFT'])
 ```
-**Tables** - A dictionary of tables. Each value in the dictionary is of class Table. 
-Usage: dbName.Tables[tableName]
-```python
-In : solnDB.TableNames
-Out: ['tableName1', 'tableName2','tableName3']
+**Tables** - A dictionary of tables. Each value in the dictionary is of class Table. See [class Table documentation](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table) for documentation on Table variables and methods.
 ```
-(TableNames variable contains list of all valid table names)
-Queries - Dictionary of queries. Each instance is of class Table.
-```python
-In : solnDB.TableNames
-Out: ['tableName1', 'tableName2','tableName3']
+In : solnDB.Tables['tableName']
+Out: <Table>
 ```
-Methods
+The TableNames variable is a list of all the table names (i.e. keys) in the Tables dictionary.
+
+**Queries** - Dictionary of queries. Each value in the dictionary is of class Table. See [class Table documentation](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table) for documentation on Table variables and methods. The QueryNames variable is a list of all the query names (i.e. keys) in the Queries dictionary.
+
+### Public Methods
 None
 
-Note: There are protected variables and methods not listed above. But these are not designed to be used outside of instance instantiation.
-
-
-
+### Private and Protected Methods
+There are private and protected variables and methods. Use of these variable and methods is beyond the scope of this documentation. The private and protected methods are not designed to be used by end users.
