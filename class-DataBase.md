@@ -18,7 +18,6 @@ Out: ['tableName1', 'tableName2','tableName3']
 **QueryNames** - A list of all query names in the database.
 
 **Relationships** - A dictionary of dictionaries of Relationship tuples. A relationship includes the tables and fields in the relationship as well as the type of join and referential integrity.
-`Whats this due`
 ```
 In : solnDB.Relationships['tableName']['foreignTableName']['fieldName']
 Out: Relationship(Table='tableName', Field='fieldName', RelatedTable='foreignTableName', RelatedField='foreignFieldName', EnforceIntegrity=[True|False], JoinType=['INNER'|'RIGHT'|'LEFT'])
