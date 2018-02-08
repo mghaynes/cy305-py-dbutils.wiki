@@ -22,7 +22,11 @@ Tables are instantiated when the database is created.
 
 **_ColumnCount_** - The number of columns in the table/query as type integer.
 
-**_ColumnMetaData_**
+**_ColumnMetaData_** - Holds meta data for each field in the table/query as a list of ColumnMeta named tuples. The ColumnMeta named tuple has values (Name, Type, Size) where Name is the name of the field, type is the type of the field, and size is the size of the field. Valid types are: 'Yes/No', 'Autonumber', 'LongInteger', 'Double', 'Date/Time', 'ShortText', and 'UNKNOWN'.
+```
+In:  solnDB.Tables['Awards'].ColumnMetaData
+Out: [ColumnMeta(Name='awardID', Type='Autonumber', Size=4), ColumnMeta(Name='awardName', Type='ShortText', Size=255)] 
+``` 
 
 **_PrimaryKeys_**
 
