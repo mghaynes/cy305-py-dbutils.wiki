@@ -7,10 +7,15 @@ Example:
 ```python
 solnDB = DataBase(dbPath)
 ```
-_Note: There is an optional debug parameter that controls output. Debug is only intended to be used during development_
+_Note: There is an optional debug parameter that can be set during instantiation. Debug controls output and is only intended to be used during development._
 
 ### Class Variables
 TableNames - List of table names
+Ex.
+```python
+In: solnDB.TableNames
+Out: ['tableName1', 'tableName2','tableName3']
+```
 QueryNames - List of query names
 Relationships - 
 Tables - Dictionary of tables. Each instance is of class Table.
