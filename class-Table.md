@@ -1,8 +1,8 @@
 ## Overview
-The Table class is used to store metadata for a Table. 
+The Table class is used to store metadata for a table or query. 
 
 ## Instantiation
-Tables are instantiated when the database is created. The table class is used to store metadata for both tables and queries. 
+Tables are instantiated when the database is created. 
 
 ## Class Variables
 * Name
