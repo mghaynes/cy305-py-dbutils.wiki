@@ -4,9 +4,9 @@ The DataBase class is used to store metadata for the database.
 ### Instantiation
 An instance of DataBase class is instantiated with the path to an MS Access database file.
 Example:
-`
+```
 solnDB = DataBase(dbPath)
-`
+```
 _Note: There is an optional debug parameter that can be set during instantiation. Debug controls output and is only intended to be used during development._
 
 ### Class Variables
