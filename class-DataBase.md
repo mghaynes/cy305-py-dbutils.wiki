@@ -10,8 +10,7 @@ solnDB = DataBase(dbPath)
 _Note: There is an optional debug parameter that can be set during instantiation. Debug controls output and is only intended to be used during development._
 
 ### Class Variables
-#### TableNames
-A List of table names. 
+**TableNames** - A List of table names. 
 ```python
 In : solnDB.TableNames
 Out: ['tableName1', 'tableName2','tableName3']
