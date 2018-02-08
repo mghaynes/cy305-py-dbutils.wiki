@@ -11,6 +11,7 @@ _Note: There is an optional debug parameter that can be set during instantiation
 
 ### Class Variables
 ##### TableNames
+**TableNames**
 A List of table names. 
 ```python
 In : solnDB.TableNames
