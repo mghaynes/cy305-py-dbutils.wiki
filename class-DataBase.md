@@ -17,12 +17,12 @@ Out: ['tableName1', 'tableName2','tableName3']
 ```
 **QueryNames** - A list of all query names in the database.
 
-**Relationships** - A dictionary of dictionaries of Relationship tuples. A relationship includes the tables and fields in the relationship as well as the type of join and referential integrity.
+**Relationships** - A dictionary of dictionaries of Relationship tuples. A Relationship tuple includes the tables and fields in the relationship as well as the type of join and referential integrity.
 ```
 In : solnDB.Relationships['tableName']['foreignTableName']['fieldName']
 Out: Relationship(Table='tableName', Field='fieldName', RelatedTable='foreignTableName', RelatedField='foreignFieldName', EnforceIntegrity=[True|False], JoinType=['INNER'|'RIGHT'|'LEFT'])
 ```
-Tables - Dictionary of tables. Each instance is of class Table.
+**Tables** - A dictionary of tables. Each value in the dictionary is of class Table. 
 Usage: dbName.Tables[tableName]
 ```python
 In : solnDB.TableNames
