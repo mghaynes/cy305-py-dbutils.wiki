@@ -1,4 +1,4 @@
-### Overview
+## Overview
 The DataBase class is used to store metadata for the database. 
 
 ### Instantiation
