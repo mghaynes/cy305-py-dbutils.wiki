@@ -28,7 +28,7 @@ The TableNames variable is a list of all the table names (i.e. keys) in the Tabl
 
 **_Queries_** - Dictionary of queries. Each value in the dictionary is of class Table. See [class Table documentation](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table) for documentation on Table variables and methods. The QueryNames variable is a list of all the query names (i.e. keys) in the Queries dictionary.
 
-<a id=#Relationships>**_Relationships_**</a> - A dictionary of dictionaries of Relationship tuples. A Relationship tuple includes the tables and fields in the relationship as well as the type of join and referential integrity.
+<p id=#Relationships>**_Relationships_** - A dictionary of dictionaries of Relationship tuples. A Relationship tuple includes the tables and fields in the relationship as well as the type of join and referential integrity.</p>
 ```
 In : solnDB.Relationships['tableName']['foreignTableName']['fieldName']
 Out: Relationship(Table='tableName', Field='fieldName', RelatedTable='foreignTableName', RelatedField='foreignFieldName', EnforceIntegrity=[True|False], JoinType=['INNER'|'RIGHT'|'LEFT'])
