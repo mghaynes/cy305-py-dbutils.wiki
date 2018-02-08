@@ -1,7 +1,7 @@
 ## Overview
 The DataBase class is used to store metadata for the database. 
 
-### Instantiation
+## Instantiation
 An instance of DataBase class is instantiated with the path to an MS Access database file.
 Example:
 ```python
@@ -9,27 +9,27 @@ solnDB = DataBase(dbPath)
 ```
 _Note: There is an optional debug parameter that can be set during instantiation. Debug controls output and is only intended to be used during development._
 
-### Class Variables
-*TableNames* - A list of all table names in the database.
+## Class Variables
+**_TableNames_** - A list of all table names in the database.
 ```
 In : solnDB.TableNames
 Out: ['tableName1', 'tableName2','tableName3']
 ```
-*QueryNames* - A list of all query names in the database.
+**_QueryNames_** - A list of all query names in the database.
 
-*Relationships* - A dictionary of dictionaries of Relationship tuples. A Relationship tuple includes the tables and fields in the relationship as well as the type of join and referential integrity.
+**_Relationships_** - A dictionary of dictionaries of Relationship tuples. A Relationship tuple includes the tables and fields in the relationship as well as the type of join and referential integrity.
 ```
 In : solnDB.Relationships['tableName']['foreignTableName']['fieldName']
 Out: Relationship(Table='tableName', Field='fieldName', RelatedTable='foreignTableName', RelatedField='foreignFieldName', EnforceIntegrity=[True|False], JoinType=['INNER'|'RIGHT'|'LEFT'])
 ```
-*Tables* - A dictionary of tables. Each value in the dictionary is of class Table. See [class Table documentation](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table) for documentation on Table variables and methods.
+**_Tables_** - A dictionary of tables. Each value in the dictionary is of class Table. See [class Table documentation](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table) for documentation on Table variables and methods.
 ```
 In : solnDB.Tables['tableName']
 Out: <Table>
 ```
 The TableNames variable is a list of all the table names (i.e. keys) in the Tables dictionary.
 
-*Queries* - Dictionary of queries. Each value in the dictionary is of class Table. See [class Table documentation](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table) for documentation on Table variables and methods. The QueryNames variable is a list of all the query names (i.e. keys) in the Queries dictionary.
+**_Queries_** - Dictionary of queries. Each value in the dictionary is of class Table. See [class Table documentation](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table) for documentation on Table variables and methods. The QueryNames variable is a list of all the query names (i.e. keys) in the Queries dictionary.
 
 ### Public Methods
 None
