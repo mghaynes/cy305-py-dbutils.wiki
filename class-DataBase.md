@@ -10,18 +10,31 @@ solnDB = DataBase(dbPath)
 _Note: There is an optional debug parameter that can be set during instantiation. Debug controls output and is only intended to be used during development._
 
 ### Class Variables
-**TableNames** - A List of table names. 
+**TableNames** - A list of all table names in the database.
 ```python
 In : solnDB.TableNames
 Out: ['tableName1', 'tableName2','tableName3']
 ```
-QueryNames - List of query names
-Relationships - 
+**QueryNames** - A list of all query names in the database.
+
+**Relationships** - A dictionary of dictionaries of Relationship tuples. A relationship includes the tables and fields in the relationship as well as the type of join and referential integrity.
+`Whats this due`
+```python
+In : solnDB.Relationships['tableName']['foreignTableName']['fieldName']
+Out: Relationship(Table='tableName', Field='fieldName', RelatedTable='foreignTableName', RelatedField='foreignFieldName', EnforceIntegrity=
+```
 Tables - Dictionary of tables. Each instance is of class Table.
 Usage: dbName.Tables[tableName]
+```python
+In : solnDB.TableNames
+Out: ['tableName1', 'tableName2','tableName3']
+```
 (TableNames variable contains list of all valid table names)
 Queries - Dictionary of queries. Each instance is of class Table.
-
+```python
+In : solnDB.TableNames
+Out: ['tableName1', 'tableName2','tableName3']
+```
 Methods
 None
 
