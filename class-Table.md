@@ -66,6 +66,3 @@ Out: Lookup(DisplayControl='Combo box', RowSourceType='Table/Query', RowSource='
 **_GetTypes_** - Returns a list of column types in a table/query. 
 
 **_GetSizes_** - Returns a list of column sizes in a table/query.
-
-
-### Private and Protected Methods
