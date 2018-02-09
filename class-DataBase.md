@@ -41,4 +41,4 @@ Out: Relationship(Table='tableName', Field='fieldName', RelatedTable='foreignTab
 None
 
 ### Private and Protected Methods
-There are private and protected variables and methods. Use of these variable and methods is beyond the scope of this documentation. The private and protected methods are not designed to be used by end users.
+There may be private and protected variables and methods. Use of these variable and methods is beyond the scope of this documentation. The private and protected methods are not designed to be used by end users.
