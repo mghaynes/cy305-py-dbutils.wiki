@@ -1,6 +1,11 @@
 Welcome to the documentation for our python utility for Microsoft Access databases!
 
-https://github.com/mghaynes/cy305-py-dbutils/wiki/class-DataBase
+### Documentation
+* Readme
+#### Classes 
+* [DataBase](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-DataBase)
+* [Tables](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-Table)
+#### Grading
 
 ### Background
 This project started because we teach Microsoft Access as part of a survey information technology course at the United States Military Academy. Students in the class have to complete a project using Access. With 8 instructors for 400 students, grading the database project can be a tedious task. Students are asked to do very specific things in the project, hence the project lends itself to some form of auto grading.
