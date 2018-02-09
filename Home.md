@@ -20,7 +20,9 @@ Thus, we set out to develop a library that would serve two purposes.
 2. Compare two tables or queries
 
 ### The Library
-We have created a lib
+For those wanting to access the different elements and properties of Microsoft Access tables and queries, the library pulls metadata from all the tables and queries in an Access database. The metadata is stored primarily in the DataBase and Table classes.
+
+For those looking to compare to tables or queries, the library has a series of functions that compare two tables or queries.
 
 ### Acknowledgments
 We would like to thank key contributors to this project - Dr. Malcolm Haynes and MAJ Keith Major.
