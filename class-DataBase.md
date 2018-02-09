@@ -18,7 +18,7 @@ _Note: There is an optional debug parameter that can be set during instantiation
 * Relationships
 
 **Methods**
-None
+* None
 ## Class Variables
 **_TableNames_** - A list of all table names in the database.
 ```
