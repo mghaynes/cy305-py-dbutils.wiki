@@ -36,7 +36,7 @@ Out: [ColumnMeta(Name='awardID', Type='Autonumber', Size=4), ColumnMeta(Name='aw
 
 **_SQL_** (Query Only) - The SQL string associated with a query.
 
-### Public Methods
+### Methods
 **_GetRecords_** - Returns a list of all records in a table/query.
 
 **_GetLookups(fieldName)_** - Takes as input a fieldName string. Returns a Lookup named tuple. A Lookup tuple contains the following fields: DisplayControl, RowSourceType, RowSource, BoundColumn, ColumnCount, ColumnWidths, LimitToList.
