@@ -41,22 +41,22 @@ Out: [ColumnMeta(Name='awardID', Type='Autonumber', Size=4), ColumnMeta(Name='aw
 
 **_GetLookups(fieldName)_** - Takes as input a fieldName string. Returns a Lookup named tuple. A Lookup tuple contains the following fields: DisplayControl, RowSourceType, RowSource, BoundColumn, ColumnCount, ColumnWidths, LimitToList.
 
-DisplayControl = ['Combo box' | 'List box' | 'Text box']
+_DisplayControl_ = ['Combo box' | 'List box' | 'Text box']
 
-RowSourceType = ['Table/Query' | 'Value List' | 'Field List']
+_RowSourceType_ = ['Table/Query' | 'Value List' | 'Field List']
 
-RowSource  = String
+_RowSource_  = String
 
 Note: for RowSourceType='Table/Query', RowSource returns the lookup table. For 'Value List' it returns the user defined lookup list.
 
-BoundColumn = Integer
+_BoundColumn_ = Integer
 
-ColumnCount = Integer
+_ColumnCount_ = Integer
 
-ColumnWidths = String
+_ColumnWidths_ = String
 Note: Column widths separated by ';'. Column widths given in twips (twentieth of an inch point). 1 inch = 1440 twips and 1 centimeter = 567 twips.
 
-LimitToList = [True | False]
+_LimitToList_ = [True | False]
 ```
 In:  GetLookups('soldierTrained')
 Out: Lookup(DisplayControl='Combo box', RowSourceType='Table/Query', RowSource='SoldierNames', BoundColumn=1, ColumnCount=2, ColumnWidths='0;1440', LimitToList=True)
