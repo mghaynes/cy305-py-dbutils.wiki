@@ -32,11 +32,37 @@ Out: [ColumnMeta(Name='awardID', Type='Autonumber', Size=4), ColumnMeta(Name='aw
 
 **_PrimaryKeys_** (Table Only) - A list of the table's primary key(s).
 
-**_ForeignKeys_** (Table Only) - A list of the table's foreign keys as Relationship named tuples. 
+**_ForeignKeys_** (Table Only) - A list of the table's foreign keys as Relationship named tuples. See the [DataBase class page](https://github.com/mghaynes/cy305-py-dbutils/wiki/class-DataBase) for more on the Relationship named tuple.
 
-**_SQL_** (Query Only) - 
+**_SQL_** (Query Only) - The SQL string associated with a query.
 
 ### Public Methods
+**_GetRecords_** - Returns a list of all records in a table/query.
+
+**_GetLookups(fieldName)_** - Takes as input a fieldName string. Returns a Lookup named tuple. A Lookup tuple contains the following fields: DisplayControl, RowSourceType, RowSource, BoundColumn, ColumnCount, ColumnWidths, LimitToList.
+
+DisplayControl = ['Combo box' | 'List box' | 'Text box']
+
+RowSourceType = ['Table/Query' | 'Value List' | 'Field List']
+
+RowSource  = String
+
+Note: for RowSourceType='Table/Query', RowSource returns the lookup table. For 'Value List' it returns the user defined lookup list.
+
+BoundColumn = Integer
+
+ColumnCount = Integer
+
+ColumnWidths = String
+Note: Column widths separated by ';'. Column widths given in twips (twentieth of an inch point). 1 inch = 1440 twips and 1 centimeter = 567 twips.
+
+LimitToList = [True | False]
+
+**_GetFields_** - Returns a list of column names in a table/query.
+
+**_GetTypes_** - Returns a list of column types in a table/query. 
+
+**_GetSizes_** - Returns a list of column sizes in a table/query.
 
 
 ### Private and Protected Methods
