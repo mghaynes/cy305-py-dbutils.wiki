@@ -9,13 +9,17 @@ solnDB = DataBase(dbPath)
 ```
 _Note: There is an optional debug parameter that can be set during instantiation. Debug controls output and is only intended to be used during development._
 
-## Class Variables
+## Class Variables and Methods
+**Variables**
 * TableNames
 * QueryNames
 * Tables
 * Queries
 * Relationships
 
+**Methods**
+None
+## Class Variables
 **_TableNames_** - A list of all table names in the database.
 ```
 In : solnDB.TableNames
