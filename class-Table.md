@@ -57,7 +57,10 @@ ColumnWidths = String
 Note: Column widths separated by ';'. Column widths given in twips (twentieth of an inch point). 1 inch = 1440 twips and 1 centimeter = 567 twips.
 
 LimitToList = [True | False]
-
+```
+In:  GetLookups('soldierTrained')
+Out: Lookup(DisplayControl='Combo box', RowSourceType='Table/Query', RowSource='SoldierNames', BoundColumn=1, ColumnCount=2, ColumnWidths='0;1440', LimitToList=True)
+```
 **_GetFields_** - Returns a list of column names in a table/query.
 
 **_GetTypes_** - Returns a list of column types in a table/query. 
