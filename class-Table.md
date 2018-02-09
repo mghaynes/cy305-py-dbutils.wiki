@@ -4,7 +4,8 @@ The Table class is used to store metadata for a table or query.
 ## Instantiation
 Tables are instantiated when the database is created. 
 
-## Class Variables
+## Class Variables and Methods
+**Variables**
 * Name
 * TableType
 * RecordCount
@@ -13,6 +14,15 @@ Tables are instantiated when the database is created.
 * PrimaryKeys (Table Only)
 * ForeignKeys (Table Only)
 * SQL (Query Only)
+
+**Methods**
+* GetRecords
+* GetLookups
+* GetFields
+* GetTypes
+* GetSizes
+
+## Class Variables
 
 **_Name_** - The name of the table as type string.
 
@@ -36,7 +46,7 @@ Out: [ColumnMeta(Name='awardID', Type='Autonumber', Size=4), ColumnMeta(Name='aw
 
 **_SQL_** (Query Only) - The SQL string associated with a query.
 
-### Methods
+### Public Methods
 **_GetRecords_** - Returns a list of all records in a table/query.
 
 **_GetLookups(fieldName)_** - Takes as input a fieldName string. Returns a Lookup named tuple. A Lookup tuple contains the following fields: DisplayControl, RowSourceType, RowSource, BoundColumn, ColumnCount, ColumnWidths, LimitToList.
@@ -66,3 +76,6 @@ Out: Lookup(DisplayControl='Combo box', RowSourceType='Table/Query', RowSource='
 **_GetTypes_** - Returns a list of column types in a table/query. 
 
 **_GetSizes_** - Returns a list of column sizes in a table/query.
+
+### Private and Protected Methods
+There may be private and protected variables and methods. Use of these variable and methods is beyond the scope of this documentation. The private and protected methods are not designed to be used by end users.
